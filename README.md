@@ -1,1 +1,49 @@
-# kesit-secici-indir
+# Kesit Seçici — indirme
+
+Bursa Kadı Sicilleri projesi için görüntü üzerinde ortak koordinatlarla kesit seçme programı. Mac ve Windows'ta çalışır, internet ya da hesap gerektirmez.
+
+## İndir (sürüm 0.1.1)
+
+Bilgisayarınıza uygun dosyaya tıklayın; indirme hemen başlar:
+
+| Bilgisayar | İndir |
+|---|---|
+| Mac, Apple Silicon (M1, M2, M3, M4…) | [Kesit.Secici_0.1.1_aarch64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.1.1_aarch64.dmg) |
+| Mac, Intel işlemcili | [Kesit.Secici_0.1.1_x64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.1.1_x64.dmg) |
+| Windows | [Kesit.Secici_0.1.1_x64-setup.exe](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.1.1_x64-setup.exe) |
+
+Mac'inizin hangisi olduğunu bilmiyorsanız: sol üstte  → **Bu Mac Hakkında**. "Çip: Apple M…" yazıyorsa Apple Silicon, "İşlemci: Intel" yazıyorsa Intel.
+
+## Kurulum
+
+**Mac**
+1. `.dmg` dosyasını açın, **Kesit Seçici**'yi **Uygulamalar** klasörüne sürükleyin.
+2. İlk açılışta "geliştirici doğrulanamıyor" uyarısı çıkar; program imzasız olduğu için bu beklenen bir durumdur. **Tamam** deyin.
+3. **Sistem Ayarları → Gizlilik ve Güvenlik**'e gidin, aşağıda "Kesit Seçici engellendi" satırının yanındaki **Yine de Aç**'a basın ve onaylayın. Bu yalnız bir kez yapılır.
+
+**Windows**
+1. `setup.exe` dosyasını çalıştırın.
+2. "Windows bilgisayarınızı korudu" uyarısı çıkarsa **Ek bilgi → Yine de çalıştır** deyin.
+
+## İlk ayar (bir kez)
+
+1. Programı açın, boş ekrana tıklayıp **görüntü klasörünü** (A-03) seçin.
+2. Üst çubuktan **Ortak klasör**'e basın ve ekibin ortak klasörünü seçin (OneDrive'da paylaşılan proje klasörü). Program orada `kesit_ortak` adlı bir klasör açar.
+3. Adınızı yazın; paylaştığınız işaretlerde bu ad görünür.
+
+Program bu seçimleri hatırlar; sonraki açılışlarda doğrudan son baktığınız görüntüden başlar.
+
+## Ortak çalışma
+
+- **Sayfa sınırları:** Birinin çizdiği sağ/sol sayfa sınırı herkeste görünür. Bir görüntü için en son çizilen sınır geçerlidir.
+- **Paylaşılan işaretler:** Bir bölgeyi seçip not yazın ve **işaret olarak paylaş**'a basın. İşaret ekipteki herkesin listesine düşer; tıklayan aynı yere gider.
+- **Koordinat satırı:** `0106 · a · x=2246..2349, y=1061..1135` biçimindeki satırları e-postayla ya da mesajla da paylaşabilirsiniz; **Konuma git** kutusuna yapıştırmak yeterli.
+- Her ekip üyesi yalnız kendi dosyasına yazar (`kesit_ortak/<ad>.json`), bu yüzden kayıtlar birbirini ezmez. OneDrive eşitlemesine bağlı olarak değişiklikler birkaç saniye ile birkaç dakika içinde herkese ulaşır.
+
+## Güncelleme
+
+Yeni sürüm çıkınca program açılışta üstte sarı bir şeritle haber verir. **İndir ve kur**'a basıp yeni dosyayı kurmanız yeterli; ayarlarınız ve kayıtlarınız korunur.
+
+## Koordinat standardı
+
+Orijinal görüntü pikseli; başlangıç sol üst köşe (0,0); x sağa, y aşağı artar. Sayfa: sınır çizgisinin sağı **a**, solu **b**. Döndürülmüş seçimde `açı`, serbest seçimde `çokgen=(x,y; …)` eklenir.

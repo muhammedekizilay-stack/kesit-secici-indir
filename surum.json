@@ -1,0 +1,10 @@
+{
+ "surum": "0.1.1",
+ "tarih": "2026-11-28",
+ "not": "",
+ "dosyalar": {
+  "mac_apple_silicon": "Kesit.Secici_0.1.1_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.1.1_x64.dmg",
+  "windows": "Kesit.Secici_0.1.1_x64-setup.exe"
+ }
+}
