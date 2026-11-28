@@ -1,7 +1,7 @@
 {
  "surum": "0.1.4",
  "tarih": "2026-11-28",
- "not": "Sayfa sınırları artık görüntü klasöründeki sayfa_sinirlari.json dosyasına otomatik kaydediliyor.",
+ "not": "Kurmadan önce programdan tamamen çıkın: Mac'te ⌘Q (yalnız pencereyi kapatmak yetmez), Windows'ta pencereyi kapatın.",
  "dosyalar": {
   "mac_apple_silicon": "Kesit.Secici_0.1.4_aarch64.dmg",
   "mac_intel": "Kesit.Secici_0.1.4_x64.dmg",

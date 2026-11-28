@@ -42,7 +42,9 @@ Program bu seçimleri hatırlar; sonraki açılışlarda doğrudan son baktığ�
 
 ## Güncelleme
 
-Yeni sürüm çıkınca program açılışta üstte sarı bir şeritle haber verir. **İndir ve kur**'a basıp yeni dosyayı kurmanız yeterli; ayarlarınız ve kayıtlarınız korunur.
+Yeni sürüm çıkınca program açılışta üstte sarı bir şeritle haber verir. **İndir ve kur**'a basın, dosya inince **programdan tamamen çıkın** (Mac'te ⌘Q; yalnız pencereyi kapatmak yetmez) ve yeni dosyayı kurun. Ayarlarınız ve kayıtlarınız korunur.
+
+Mac'te yeni sürüm açılmazsa: program arka planda açık kalmış olabilir (Etkinlik İzleyici'de "Kesit" arayıp çıkmaya zorlayın) ya da macOS'un onayı gerekiyordur (Sistem Ayarları → Gizlilik ve Güvenlik → **Yine de Aç**). Gerekirse Terminal'de: `xattr -cr "/Applications/Kesit Seçici.app"`
 
 ## Koordinat standardı
 
