@@ -1,10 +1,10 @@
 {
- "surum": "0.1.2",
+ "surum": "0.1.3",
  "tarih": "2026-11-28",
- "not": "Yeni: Kayıt haritası (karmaşık varaklarda kayıt sınırlarını çizme).",
+ "not": "Güncelleme denetimi onarıldı; üst çubuğa sürüm ve \"Güncellemeyi denetle\" düğmesi eklendi.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.1.2_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.1.2_x64.dmg",
-  "windows": "Kesit.Secici_0.1.2_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.1.3_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.1.3_x64.dmg",
+  "windows": "Kesit.Secici_0.1.3_x64-setup.exe"
  }
 }
