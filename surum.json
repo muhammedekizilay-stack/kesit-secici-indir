@@ -1,10 +1,10 @@
 {
- "surum": "0.1.4",
+ "surum": "0.1.5",
  "tarih": "2026-11-28",
- "not": "Kurmadan önce programdan tamamen çıkın: Mac'te ⌘Q (yalnız pencereyi kapatmak yetmez), Windows'ta pencereyi kapatın.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: El aracı haritayı kapatmadan kaydırır; iz paneliyle iki parmakla kaydırma; önizlemede sürükleyerek kaydırma.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.1.4_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.1.4_x64.dmg",
-  "windows": "Kesit.Secici_0.1.4_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.1.5_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.1.5_x64.dmg",
+  "windows": "Kesit.Secici_0.1.5_x64-setup.exe"
  }
 }
