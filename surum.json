@@ -1,10 +1,10 @@
 {
- "surum": "0.1.5",
- "tarih": "2026-11-28",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: El aracı haritayı kapatmadan kaydırır; iz paneliyle iki parmakla kaydırma; önizlemede sürükleyerek kaydırma.",
+ "surum": "0.1.6",
+ "tarih": "2026-11-29",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: araç kutusundaki iki yeni tuşla (ya da Q/E) görüntüyü sola/sağa 90° çevirebilirsiniz; dik yazılmış kenar kayıtları düz görünür. Koordinatlar değişmez.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.1.5_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.1.5_x64.dmg",
-  "windows": "Kesit.Secici_0.1.5_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.1.6_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.1.6_x64.dmg",
+  "windows": "Kesit.Secici_0.1.6_x64-setup.exe"
  }
 }
