@@ -1,10 +1,10 @@
 {
- "surum": "0.1.7",
- "tarih": "2026-11-29",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: haritada bir değeri (ör. kurşun no) değiştirip hemen başka görüntüye geçince değişiklik dosyaya yazılmıyordu; giderildi. 0.1.6'dan: görüntüyü sola/sağa 90° çevirme (Q/E).",
+ "surum": "0.1.8",
+ "tarih": "2026-12-02",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Seçili bölge önizlemesi ve kayıt haritasındaki her kayıt 'Büyük aç' düğmesiyle (ya da B tuşuyla) tam ekranda açılır; orada kayıtlar arasında ◀ ▶ ile gezilir, açı ±1/±5/±90° ayarlanır. Esc kapatır.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.1.7_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.1.7_x64.dmg",
-  "windows": "Kesit.Secici_0.1.7_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.1.8_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.1.8_x64.dmg",
+  "windows": "Kesit.Secici_0.1.8_x64-setup.exe"
  }
 }
