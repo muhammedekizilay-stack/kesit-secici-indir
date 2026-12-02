@@ -2,15 +2,15 @@
 
 Bursa Kadı Sicilleri projesi için görüntü üzerinde ortak koordinatlarla kesit seçme programı. Mac ve Windows'ta çalışır, internet ya da hesap gerektirmez.
 
-## İndir (sürüm 0.1.8)
+## İndir (sürüm 0.2.0)
 
 Bilgisayarınıza uygun dosyaya tıklayın; indirme hemen başlar:
 
 | Bilgisayar | İndir |
 |---|---|
-| Mac, Apple Silicon (M1, M2, M3, M4…) | [Kesit.Secici_0.1.8_aarch64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.1.8_aarch64.dmg) |
-| Mac, Intel işlemcili | [Kesit.Secici_0.1.8_x64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.1.8_x64.dmg) |
-| Windows | [Kesit.Secici_0.1.8_x64-setup.exe](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.1.8_x64-setup.exe) |
+| Mac, Apple Silicon (M1, M2, M3, M4…) | [Kesit.Secici_0.2.0_aarch64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.0_aarch64.dmg) |
+| Mac, Intel işlemcili | [Kesit.Secici_0.2.0_x64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.0_x64.dmg) |
+| Windows | [Kesit.Secici_0.2.0_x64-setup.exe](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.0_x64-setup.exe) |
 
 Mac'inizin hangisi olduğunu bilmiyorsanız: sol üstte  → **Bu Mac Hakkında**. "Çip: Apple M…" yazıyorsa Apple Silicon, "İşlemci: Intel" yazıyorsa Intel.
 
@@ -28,15 +28,16 @@ Mac'inizin hangisi olduğunu bilmiyorsanız: sol üstte  → **Bu Mac Hakkında*
 ## İlk ayar (bir kez)
 
 1. Programı açın, boş ekrana tıklayıp **görüntü klasörünü** (A-03) seçin.
-2. Üst çubuktan **Ortak klasör**'e basın ve ekibin ortak klasörünü seçin (OneDrive'da paylaşılan proje klasörü). Program orada `kesit_ortak` adlı bir klasör açar.
-3. Adınızı yazın; paylaştığınız işaretlerde bu ad görünür.
+2. Üst çubuktan **Ortak alan**'a basın ve editörden aldığınız **katılım kodunu** yapıştırın (`https://script.google.com/…#parola` biçiminde tek satır).
+3. Adınızı ya da rumuzunuzu yazın; gönderdiğiniz bölgelerde ve okunuşlarda bu ad görünür.
 
 Program bu seçimleri hatırlar; sonraki açılışlarda doğrudan son baktığınız görüntüden başlar.
 
 ## Ortak çalışma
 
 - **Sayfa sınırları:** Birinin çizdiği sağ/sol sayfa sınırı herkeste görünür. Bir görüntü için en son çizilen sınır geçerlidir.
-- **Paylaşılan işaretler:** Bir bölgeyi seçip not yazın ve **işaret olarak paylaş**'a basın. İşaret ekipteki herkesin listesine düşer; tıklayan aynı yere gider.
+- **Okunuş satırı:** Seçili bölgenin hemen altındaki satıra sonradan okuyabildiğiniz metni yazın.
+- **Ortak alan:** Okunamayan bir yeri seçip not yazın ve **Seçili bölgeyi ortak alana gönder**'e basın. **⤢ Ortak alanı aç** ile bütün ekibin gönderdiği bölgeler tam ekranda listelenir; her birinin altına kendi okunuşunuzu ekleyebilir, **görüntüde göster** ile o yere gidebilirsiniz. Görüntüler hiçbir yere yüklenmez; yalnız koordinat, not ve okunuşlar gider.
 - **Koordinat satırı:** `0106 · a · x=2246..2349, y=1061..1135` biçimindeki satırları e-postayla ya da mesajla da paylaşabilirsiniz; **Konuma git** kutusuna yapıştırmak yeterli.
 - Her ekip üyesi yalnız kendi dosyasına yazar (`kesit_ortak/<ad>.json`), bu yüzden kayıtlar birbirini ezmez. OneDrive eşitlemesine bağlı olarak değişiklikler birkaç saniye ile birkaç dakika içinde herkese ulaşır.
 
