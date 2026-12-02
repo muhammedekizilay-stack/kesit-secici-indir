@@ -1,10 +1,10 @@
 {
- "surum": "0.2.0",
+ "surum": "0.2.1",
  "tarih": "2026-12-02",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilikler: (1) Seçili bölgenin üstünde okunuş satırı. (2) Ortak alan: üstteki “Ortak alan” düğmesine editörden aldığınız katılım kodunu girin; seçili bölgeyi ortak alana gönderebilir, başkalarının bölgelerinin altına okunuş yazabilirsiniz. Ortak klasör seçmek artık gerekmez.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Ortak alanda her kartın üstünde bölgenin kendisi görünür (sizin görüntü klasörünüzden okunur, açısına göre düzeltilmiş). Tekerlekle yakınlaştırın, sürükleyerek kaydırın, çift tıkla büyütün; okunuşu hemen altına yazın.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.2.0_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.2.0_x64.dmg",
-  "windows": "Kesit.Secici_0.2.0_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.2.1_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.2.1_x64.dmg",
+  "windows": "Kesit.Secici_0.2.1_x64-setup.exe"
  }
 }
