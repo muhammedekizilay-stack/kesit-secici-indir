@@ -1,10 +1,10 @@
 {
- "surum": "0.2.2",
- "tarih": "2026-12-03",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Kayıt haritasında bir kayda tıklayınca önizlemesi hemen o kaydın altında açılır; liste ile görüntü arasında aşağı yukarı gitmek gerekmez.",
+ "surum": "0.2.3",
+ "tarih": "2026-12-04",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: Kayıt haritasında \"göster\" ve \"büyük aç\" düğmelerindeki hata giderildi. Bir kayda tıklayınca önizlemesi hemen o kaydın altında açılır.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.2.2_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.2.2_x64.dmg",
-  "windows": "Kesit.Secici_0.2.2_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.2.3_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.2.3_x64.dmg",
+  "windows": "Kesit.Secici_0.2.3_x64-setup.exe"
  }
 }
