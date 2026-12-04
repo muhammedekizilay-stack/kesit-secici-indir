@@ -1,10 +1,10 @@
 {
- "surum": "0.2.3",
+ "surum": "0.2.4",
  "tarih": "2026-12-04",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: Kayıt haritasında \"göster\" ve \"büyük aç\" düğmelerindeki hata giderildi. Bir kayda tıklayınca önizlemesi hemen o kaydın altında açılır.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Ekipten gelen sayfa sınırları artık görüntü klasörünüzdeki sayfa_sinirlari.json dosyasına da yazılır; herkesin dosyası aynı kalır.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.2.3_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.2.3_x64.dmg",
-  "windows": "Kesit.Secici_0.2.3_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.2.4_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.2.4_x64.dmg",
+  "windows": "Kesit.Secici_0.2.4_x64-setup.exe"
  }
 }
