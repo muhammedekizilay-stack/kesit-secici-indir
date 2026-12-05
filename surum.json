@@ -1,10 +1,10 @@
 {
- "surum": "0.2.6",
- "tarih": "2026-12-05",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Seçimler listesi ve Koordinat standardı artık tıklayınca açılıp kapanıyor; yan panel kısaldı.",
+ "surum": "0.2.7",
+ "tarih": "2026-12-06",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Ortak alanda her kaydı yalnız onu gönderen ve proje yöneticisi silebilir.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.2.6_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.2.6_x64.dmg",
-  "windows": "Kesit.Secici_0.2.6_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.2.7_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.2.7_x64.dmg",
+  "windows": "Kesit.Secici_0.2.7_x64-setup.exe"
  }
 }
