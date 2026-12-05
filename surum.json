@@ -1,10 +1,10 @@
 {
- "surum": "0.2.4",
- "tarih": "2026-12-04",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Ekipten gelen sayfa sınırları artık görüntü klasörünüzdeki sayfa_sinirlari.json dosyasına da yazılır; herkesin dosyası aynı kalır.",
+ "surum": "0.2.5",
+ "tarih": "2026-12-05",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Ortak alanda \"Gönderen\" süzgeci — yalnız kendi gönderdiklerinizi ya da seçtiğiniz kişilerinkini görebilirsiniz.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.2.4_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.2.4_x64.dmg",
-  "windows": "Kesit.Secici_0.2.4_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.2.5_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.2.5_x64.dmg",
+  "windows": "Kesit.Secici_0.2.5_x64-setup.exe"
  }
 }
