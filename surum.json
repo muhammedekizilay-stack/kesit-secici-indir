@@ -1,10 +1,10 @@
 {
- "surum": "0.2.7",
+ "surum": "0.2.8",
  "tarih": "2026-12-06",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Ortak alanda her kaydı yalnız onu gönderen ve proje yöneticisi silebilir.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: Ortak alanda \"sil\" ve \"Yönetici\" düğmeleri artık çalışıyor. Kartlarda gönderen, okunuşu yazan ve okunuşlar daha büyük.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.2.7_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.2.7_x64.dmg",
-  "windows": "Kesit.Secici_0.2.7_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.2.8_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.2.8_x64.dmg",
+  "windows": "Kesit.Secici_0.2.8_x64-setup.exe"
  }
 }

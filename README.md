@@ -2,15 +2,15 @@
 
 Bursa Kadı Sicilleri projesi için görüntü üzerinde ortak koordinatlarla kesit seçme programı. Mac ve Windows'ta çalışır, internet ya da hesap gerektirmez.
 
-## İndir (sürüm 0.2.7)
+## İndir (sürüm 0.2.8)
 
 Bilgisayarınıza uygun dosyaya tıklayın; indirme hemen başlar:
 
 | Bilgisayar | İndir |
 |---|---|
-| Mac, Apple Silicon (M1, M2, M3, M4…) | [Kesit.Secici_0.2.7_aarch64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.7_aarch64.dmg) |
-| Mac, Intel işlemcili | [Kesit.Secici_0.2.7_x64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.7_x64.dmg) |
-| Windows | [Kesit.Secici_0.2.7_x64-setup.exe](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.7_x64-setup.exe) |
+| Mac, Apple Silicon (M1, M2, M3, M4…) | [Kesit.Secici_0.2.8_aarch64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.8_aarch64.dmg) |
+| Mac, Intel işlemcili | [Kesit.Secici_0.2.8_x64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.8_x64.dmg) |
+| Windows | [Kesit.Secici_0.2.8_x64-setup.exe](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.2.8_x64-setup.exe) |
 
 Mac'inizin hangisi olduğunu bilmiyorsanız: sol üstte  → **Bu Mac Hakkında**. "Çip: Apple M…" yazıyorsa Apple Silicon, "İşlemci: Intel" yazıyorsa Intel.
 
