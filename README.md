@@ -39,7 +39,8 @@ Program bu seçimleri hatırlar; sonraki açılışlarda doğrudan son baktığ�
 - **Okunuş satırı:** Seçili bölgenin hemen altındaki satıra sonradan okuyabildiğiniz metni yazın.
 - **Ortak alan:** Okunamayan bir yeri seçip not yazın ve **Seçili bölgeyi ortak alana gönder**'e basın. **⤢ Ortak alanı aç** ile bütün ekibin gönderdiği bölgeler tam ekranda listelenir; her birinin altına kendi okunuşunuzu ekleyebilir, **görüntüde göster** ile o yere gidebilirsiniz. Görüntüler hiçbir yere yüklenmez; yalnız koordinat, not ve okunuşlar gider.
 - **Koordinat satırı:** `0106 · a · x=2246..2349, y=1061..1135` biçimindeki satırları e-postayla ya da mesajla da paylaşabilirsiniz; **Konuma git** kutusuna yapıştırmak yeterli.
-- Her ekip üyesi yalnız kendi dosyasına yazar (`kesit_ortak/<ad>.json`), bu yüzden kayıtlar birbirini ezmez. OneDrive eşitlemesine bağlı olarak değişiklikler birkaç saniye ile birkaç dakika içinde herkese ulaşır.
+- Ortak alan, editörün Google hesabındaki bir Google E-Tablo üzerinden çalışır; katılım kodunu giren herkes aynı alana bağlanır. Program ortak alanı yarım dakikada bir yeniler, bu yüzden gönderilen bölgeler ve okunuşlar kısa sürede herkese ulaşır. OneDrive'da ortak bir klasör seçmeniz gerekmez.
+- Sayfa sınırları ve kayıt haritaları seçtiğiniz görüntü klasörüne de yazılır (`sayfa_sinirlari.json`, `kayit_haritasi/NNNN.json`). Bu yüzden görüntü klasörünün kendi bilgisayarınızdaki bir kopyasıyla çalışmanız önerilir.
 
 ## Güncelleme
 
