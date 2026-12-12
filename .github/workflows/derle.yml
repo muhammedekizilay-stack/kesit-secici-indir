@@ -1,0 +1,105 @@
+name: Derle ve indirme sayfasını güncelle
+
+# Özel kaynak deposunu (kesit-secici) KAYNAK_TOKEN sırrıyla salt okur çeker, Mac ve Windows kurulum
+# dosyalarını derler; indir/ klasörüne koyup surum.json ve README'yi yeni sürüme günceller.
+# Açık depoda çalıştığı için GitHub Actions dakikası harcamaz.
+# Tetikleme: "derle" dalına gönderim ya da Actions sekmesinden elle (isteğe bağlı kaynak dalı).
+on:
+  push:
+    branches: [derle]
+  workflow_dispatch:
+    inputs:
+      kaynak_dal:
+        description: 'kesit-secici deposunda derlenecek dal'
+        default: 'yayin'
+
+permissions:
+  contents: write
+
+jobs:
+  derle:
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - platform: macos-latest
+            target: aarch64-apple-darwin
+            ad: mac_apple_silicon
+          - platform: macos-latest
+            target: x86_64-apple-darwin
+            ad: mac_intel
+          - platform: windows-latest
+            target: x86_64-pc-windows-msvc
+            ad: windows
+    runs-on: ${{ matrix.platform }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: muhammedekizilay-stack/kesit-secici
+          ref: ${{ inputs.kaynak_dal || 'yayin' }}
+          token: ${{ secrets.KAYNAK_TOKEN }}
+          path: kaynak
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: './kaynak/src-tauri -> target'
+      - name: Derle
+        working-directory: kaynak
+        shell: bash
+        run: |
+          npm install
+          npx tauri build --target ${{ matrix.target }}
+      - name: Kurulum dosyasını topla
+        shell: bash
+        run: |
+          mkdir -p cikti
+          B=kaynak/src-tauri/target/${{ matrix.target }}/release/bundle
+          find "$B" \( -name '*.dmg' -o -name '*-setup.exe' \) -exec cp {} cikti/ \;
+          ls -l cikti
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.ad }}
+          path: cikti/*
+
+  yayimla:
+    needs: derle
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          path: yeni
+      - name: indir/ ve surum.json güncelle
+        shell: bash
+        run: |
+          set -e
+          ls -lR yeni
+          SURUM=$(ls yeni/windows/ | head -1 | sed -E 's/^[^_]*_([0-9.]+)_.*/\1/')
+          echo "sürüm: $SURUM"
+          ESKI=$(python3 -c "import json;print(json.load(open('surum.json'))['surum'])")
+          git rm -q --ignore-unmatch "indir/*_${ESKI}_*"
+          mkdir -p indir
+          for f in yeni/*/*; do n=$(basename "$f"); cp "$f" "indir/Kesit.Secici_${n#*_}"; done
+          MA=$(ls indir | grep "_${SURUM}_aarch64.dmg"); MI=$(ls indir | grep "_${SURUM}_x64.dmg"); WI=$(ls indir | grep "_${SURUM}_x64-setup.exe")
+          python3 - "$SURUM" "$MA" "$MI" "$WI" "$ESKI" <<'PY'
+          import json, sys, datetime, re
+          s, ma, mi, wi, eski = sys.argv[1:]
+          j = json.load(open('surum.json'))
+          not_ = open('.github/surum_notu.txt', encoding='utf-8').read().strip() if __import__('os').path.exists('.github/surum_notu.txt') else j.get('not', '')
+          j.update({'surum': s, 'tarih': datetime.date.today().isoformat(), 'not': not_, 'dosyalar': {'mac_apple_silicon': ma, 'mac_intel': mi, 'windows': wi}})
+          open('surum.json', 'w', encoding='utf-8').write(json.dumps(j, ensure_ascii=False, indent=1) + '\n')
+          r = open('README.md', encoding='utf-8').read().replace('_' + eski + '_', '_' + s + '_').replace('sürüm ' + eski, 'sürüm ' + s)
+          open('README.md', 'w', encoding='utf-8').write(r)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A indir surum.json README.md
+          git commit -m "Kesit Seçici $SURUM kurulum dosyaları"
+          git push origin HEAD:main

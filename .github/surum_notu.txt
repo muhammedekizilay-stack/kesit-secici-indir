@@ -1,0 +1,1 @@
+Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Sayfalar artık varak numarasıyla adlandırılıyor: her görüntüde sol sayfa a, sağ sayfa b; ..._0002.jpg sol 1a, sağ 1b; ..._0003.jpg sol 2a, sağ 2b. "no" kutusuna 2a yazarak varağa gidilebilir. Eski kayıt haritaları ilk açılışta yeni etiketlere geçirilir (yedek: kayit_haritasi/yedek).
