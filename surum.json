@@ -1,10 +1,10 @@
 {
- "surum": "0.3.3",
+ "surum": "0.3.4",
  "tarih": "2026-12-14",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: Enter ile kilit. Çizdiğiniz kaydı ya da seçimi Enter ile kilitleyin; kilitli olan fareyle yanlışlıkla kaydırılmaz. Kilidi açmak için yine Enter, sağ tık → \"Kilidi aç\" ya da paneldeki düğme. Yeni: ortak sınır. Alt kaydı çizerken üst kayda biraz taşırın; ortak kenar üst kaydın çizgisine kendiliğinden oturur (Alt/⌥ basılıyken oturmaz).",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: \"✱ okunamayan\" düğmesi. Benim metnim sekmesinde okuyamadığınız her kelimenin yerine * koyun (düğme ya da klavyedeki * tuşu); kaç okunamayan kelime kaldığı üst çubukta görünür. Kayıt haritasında etiketler artık kaydın sağ üst köşesinde ve yarı saydam, altındaki yazıyı kapatmıyor.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.3.3_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.3.3_x64.dmg",
-  "windows": "Kesit.Secici_0.3.3_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.3.4_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.3.4_x64.dmg",
+  "windows": "Kesit.Secici_0.3.4_x64-setup.exe"
  }
 }
