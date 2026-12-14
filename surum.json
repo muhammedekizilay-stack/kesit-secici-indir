@@ -1,10 +1,10 @@
 {
- "surum": "0.3.1",
+ "surum": "0.3.2",
  "tarih": "2026-12-14",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: ortak alanda editör onayı. Editörlerin \"✓ Onayla\" dediği okunuşlar kartta yeşil \"onaylı\" etiketiyle görünür ve Müteferris havuzuna en yüksek ağırlıkla girer. Ortak alanda \"Onaylananlar\" ve \"Okunmuş, onay bekleyen\" süzgeçleri eklendi.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: ortak alan açıkken görüntünün arada 15-20 saniye boş (mavi) kalması giderildi; program artık daha az bellek kullanır. Hızlı sayfa çevirirken eski görüntünün geç gelip yenisinin yerine geçmesi de engellendi.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.3.1_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.3.1_x64.dmg",
-  "windows": "Kesit.Secici_0.3.1_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.3.2_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.3.2_x64.dmg",
+  "windows": "Kesit.Secici_0.3.2_x64-setup.exe"
  }
 }
