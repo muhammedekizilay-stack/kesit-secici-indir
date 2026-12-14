@@ -1,10 +1,10 @@
 {
- "surum": "0.2.8",
- "tarih": "2026-12-06",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: Ortak alanda \"sil\" ve \"Yönetici\" düğmeleri artık çalışıyor. Kartlarda gönderen, okunuşu yazan ve okunuşlar daha büyük.",
+ "surum": "0.3.0",
+ "tarih": "2026-12-14",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: \"Çalışma alanı\" düğmesi (kurallar, kılavuzlar, Müteferris ve kaynaklar tek düğmeyle kurulur ve güncellenir), \"Müteferris’e ekle\" ve \"Ders ekle\" ile ekibin ortak havuzu. Ayrıntı: Kesit Seçici 0.3.0 rehberi.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.2.8_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.2.8_x64.dmg",
-  "windows": "Kesit.Secici_0.2.8_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.3.0_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.3.0_x64.dmg",
+  "windows": "Kesit.Secici_0.3.0_x64-setup.exe"
  }
 }
