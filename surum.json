@@ -1,10 +1,10 @@
 {
- "surum": "0.3.0",
+ "surum": "0.3.1",
  "tarih": "2026-12-14",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: \"Çalışma alanı\" düğmesi (kurallar, kılavuzlar, Müteferris ve kaynaklar tek düğmeyle kurulur ve güncellenir), \"Müteferris’e ekle\" ve \"Ders ekle\" ile ekibin ortak havuzu. Ayrıntı: Kesit Seçici 0.3.0 rehberi.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: ortak alanda editör onayı. Editörlerin \"✓ Onayla\" dediği okunuşlar kartta yeşil \"onaylı\" etiketiyle görünür ve Müteferris havuzuna en yüksek ağırlıkla girer. Ortak alanda \"Onaylananlar\" ve \"Okunmuş, onay bekleyen\" süzgeçleri eklendi.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.3.0_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.3.0_x64.dmg",
-  "windows": "Kesit.Secici_0.3.0_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.3.1_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.3.1_x64.dmg",
+  "windows": "Kesit.Secici_0.3.1_x64-setup.exe"
  }
 }
