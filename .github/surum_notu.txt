@@ -1,1 +1,1 @@
-Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: "Çalışma alanı" düğmesi (kurallar, kılavuzlar, Müteferris ve kaynaklar tek düğmeyle kurulur ve güncellenir), "Müteferris’e ekle" ve "Ders ekle" ile ekibin ortak havuzu. Ayrıntı: Kesit Seçici 0.3.0 rehberi.
+Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: ortak alanda editör onayı. Editörlerin "✓ Onayla" dediği okunuşlar kartta yeşil "onaylı" etiketiyle görünür ve Müteferris havuzuna en yüksek ağırlıkla girer. Ortak alanda "Onaylananlar" ve "Okunmuş, onay bekleyen" süzgeçleri eklendi.
