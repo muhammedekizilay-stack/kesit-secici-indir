@@ -1,1 +1,1 @@
-Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilik: Sayfalar varak numarasıyla adlandırılıyor (kılavuz md. 4): görüntü 0002 = 1a; 0003: sağ 1b, sol 2a; 0004: sağ 2b, sol 3a. "no" kutusuna 2a yazarak varağa gidilebilir. Eski kayıt haritaları ilk açılışta yeni etiketlere geçirilir (yedek: kayit_haritasi/yedek).
+Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: "Çalışma alanı" düğmesi (kurallar, kılavuzlar, Müteferris ve kaynaklar tek düğmeyle kurulur ve güncellenir), "Müteferris’e ekle" ve "Ders ekle" ile ekibin ortak havuzu. Ayrıntı: Kesit Seçici 0.3.0 rehberi.
