@@ -1,10 +1,10 @@
 {
- "surum": "0.3.4",
- "tarih": "2026-12-14",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni: \"✱ okunamayan\" düğmesi. Benim metnim sekmesinde okuyamadığınız her kelimenin yerine * koyun (düğme ya da klavyedeki * tuşu); kaç okunamayan kelime kaldığı üst çubukta görünür. Kayıt haritasında etiketler artık kaydın sağ üst köşesinde ve yarı saydam, altındaki yazıyı kapatmıyor.",
+ "surum": "0.3.5",
+ "tarih": "2026-12-15",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: Gemini okuması sekmesi okumalar/ klasörünü ve Word düzeltmesini artık her görüntü açılışında ve pencereye her dönüşte yeniden okur. Program açıkken Gemini yeni okuma yazdığında, okuma programı yeniden başlatmadan görünür.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.3.4_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.3.4_x64.dmg",
-  "windows": "Kesit.Secici_0.3.4_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.3.5_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.3.5_x64.dmg",
+  "windows": "Kesit.Secici_0.3.5_x64-setup.exe"
  }
 }
