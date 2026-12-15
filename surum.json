@@ -1,10 +1,10 @@
 {
- "surum": "0.3.5",
+ "surum": "0.4.0",
  "tarih": "2026-12-15",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: Gemini okuması sekmesi okumalar/ klasörünü ve Word düzeltmesini artık her görüntü açılışında ve pencereye her dönüşte yeniden okur. Program açıkken Gemini yeni okuma yazdığında, okuma programı yeniden başlatmadan görünür.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yeni (kılavuzun son hâline uyum): her kaydın künyesi [70b-2] biçiminde gösterilir (derkenarlar ana kayıtlardan sonra, Türkçe kayıtlarda /Türkçe); kayıtta dil seçimi; \"üstü çizili (iptal)\" kayıt türü; işaret menüsünde kılavuzun özel işaretleri (…) (?) (…?) ( ) [ ] /; okunamayan düğmesi ve * tuşu (…?) yazar. Yeni: yazı alanında \"Kişi ve yer\" sekmesi; kişiler ve yerler kalıcı kimlik numarasıyla kaydedilir. Düzeltme: kayıt kilidi program kapanınca da korunur.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.3.5_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.3.5_x64.dmg",
-  "windows": "Kesit.Secici_0.3.5_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.4.0_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.4.0_x64.dmg",
+  "windows": "Kesit.Secici_0.4.0_x64-setup.exe"
  }
 }
