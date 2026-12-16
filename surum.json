@@ -1,10 +1,10 @@
 {
- "surum": "0.4.1",
- "tarih": "2026-12-15",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltmeler: Mac'te \"Çalışma alanı → Kur / güncelle\" adımındaki \"forbidden path …/.kesit_paket/kurulu.json\" hatası giderildi (güncelledikten sonra Kur / güncelle'ye bir kez daha basın); sağ tıkta ekranın maviye boyanması giderildi; kilitli ya da komşu kaydın içinden başlayan çizim artık yeni kayıt çizer ve ortak sınıra oturur (tıklamak kaydı seçer).",
+ "surum": "0.4.2",
+ "tarih": "2026-12-16",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Düzeltme: görüntüler çalışma alanının kökünde durduğunda program köke kendini çağıran kısa AGENTS.md / GEMINI.md / CLAUDE.md yazıyor, paketin asıl kuralları \".yeni\" adıyla yanına düşüyordu. Artık bu olmuyor; güncelledikten sonra Çalışma alanı → Kur / güncelle'ye basın, kısa dosyalar asıl kurallarla değişir (yanlarında kalan \".yeni\" dosyalarını silebilirsiniz).",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.4.1_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.4.1_x64.dmg",
-  "windows": "Kesit.Secici_0.4.1_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.4.2_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.4.2_x64.dmg",
+  "windows": "Kesit.Secici_0.4.2_x64-setup.exe"
  }
 }
