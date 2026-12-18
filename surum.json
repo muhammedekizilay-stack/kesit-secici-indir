@@ -1,10 +1,10 @@
 {
- "surum": "0.4.5",
+ "surum": "0.4.6",
  "tarih": "2026-12-18",
- "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilikler: Çalışma alanı penceresinde \"Düzeni kur / düzelt\" düğmesi: klasör düzenini (Belgeler/Bursa Sicilleri + A-03) program kurar, görüntüleri yerine kopyalar, sorumluluk aralığınızı sorup DEFTER.md'ye yazar. Daha önce kurduysanız görüntünün üstünde çıkan turuncu şeritte \"Düzelt\"e basın; dağınık okumalar A-03/okumalar'a toplanır, hiçbir şey silinmez. Hazır Gemini ve Claude komutları programda (Çalışma alanı → Hazır komutlar → Kopyala). Benim metnim'in altında \"Claude'a not\" kutusu. Seçili adı sağ tıklayıp \"Kişi/Yer olarak ekle\". \"Word'e aktar\" yazdıktan sonra belgeyi açar. Gemini okuması birkaç yerde aranır. Kesit Seçici, MEK (Muhammed Emin Kızılay) tarafından geliştirilmiştir. © 2026 Muhammed Emin Kızılay, tüm hakları saklıdır.",
+ "not": "Kurmadan önce programdan tamamen çıkın (Mac: ⌘Q). Yenilikler: Benim metnim'de \"⌨ Harfler\" paneli: harfler ailelerine göre dizili; ◌ = okunamayan bir harf, ∞ = birkaç harf, harften sonra ٭ = noktası belirsiz (bu işaretler neşirde görünmez, Word'e (…?) olarak geçer). Kelimeyi sağ tıklayıp \"Kelime çözücü\": kalıba uyan adaylar okumalardan ve öneri dizininden listelenir, tıklayınca yerine yazılır. Ctrl+F / ⌘F ile Benim metnim'de arama. \"▍✕ sarıları kaldır\" düğmesi: sarı vurgular tek tıkla kalkar (⌘Z ile geri). \"Claude'a not\" kutusu sadeleşti: soldan sağa düz yazı, daha büyük punto, yazdıkça büyür. Kesit Seçici, MEK (Muhammed Emin Kızılay) tarafından geliştirilmiştir. © 2026 Muhammed Emin Kızılay, tüm hakları saklıdır.",
  "dosyalar": {
-  "mac_apple_silicon": "Kesit.Secici_0.4.5_aarch64.dmg",
-  "mac_intel": "Kesit.Secici_0.4.5_x64.dmg",
-  "windows": "Kesit.Secici_0.4.5_x64-setup.exe"
+  "mac_apple_silicon": "Kesit.Secici_0.4.6_aarch64.dmg",
+  "mac_intel": "Kesit.Secici_0.4.6_x64.dmg",
+  "windows": "Kesit.Secici_0.4.6_x64-setup.exe"
  }
 }
