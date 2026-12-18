@@ -2,6 +2,8 @@
 
 Bursa Kadı Sicilleri projesi için görüntü üzerinde ortak koordinatlarla kesit seçme programı. Mac ve Windows'ta çalışır, internet ya da hesap gerektirmez.
 
+Kesit Seçici, **MEK (Muhammed Emin Kızılay)** tarafından geliştirilmiştir. © 2026 Muhammed Emin Kızılay. Tüm hakları saklıdır. Program yalnız proje ekibinin kullanımı içindir; kopyalanması, değiştirilmesi ve dağıtılması hak sahibinin yazılı iznine bağlıdır.
+
 ## İndir (sürüm 0.4.4)
 
 Bilgisayarınıza uygun dosyaya tıklayın; indirme hemen başlar:
