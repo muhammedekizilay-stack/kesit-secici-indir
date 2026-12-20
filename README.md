@@ -4,15 +4,15 @@ Bursa Kadı Sicilleri projesi için görüntü üzerinde ortak koordinatlarla ke
 
 Kesit Seçici, **MEK (Muhammed Emin Kızılay)** tarafından geliştirilmiştir. © 2026 Muhammed Emin Kızılay. Tüm hakları saklıdır. Program yalnız proje ekibinin kullanımı içindir; kopyalanması, değiştirilmesi ve dağıtılması hak sahibinin yazılı iznine bağlıdır.
 
-## İndir (sürüm 0.4.6)
+## İndir (sürüm 0.4.7)
 
 Bilgisayarınıza uygun dosyaya tıklayın; indirme hemen başlar:
 
 | Bilgisayar | İndir |
 |---|---|
-| Mac, Apple Silicon (M1, M2, M3, M4…) | [Kesit.Secici_0.4.6_aarch64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.4.6_aarch64.dmg) |
-| Mac, Intel işlemcili | [Kesit.Secici_0.4.6_x64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.4.6_x64.dmg) |
-| Windows | [Kesit.Secici_0.4.6_x64-setup.exe](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.4.6_x64-setup.exe) |
+| Mac, Apple Silicon (M1, M2, M3, M4…) | [Kesit.Secici_0.4.7_aarch64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.4.7_aarch64.dmg) |
+| Mac, Intel işlemcili | [Kesit.Secici_0.4.7_x64.dmg](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.4.7_x64.dmg) |
+| Windows | [Kesit.Secici_0.4.7_x64-setup.exe](https://github.com/muhammedekizilay-stack/kesit-secici-indir/raw/main/indir/Kesit.Secici_0.4.7_x64-setup.exe) |
 
 Mac'inizin hangisi olduğunu bilmiyorsanız: sol üstte  → **Bu Mac Hakkında**. "Çip: Apple M…" yazıyorsa Apple Silicon, "İşlemci: Intel" yazıyorsa Intel.
 
